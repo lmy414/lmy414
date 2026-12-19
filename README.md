@@ -20,3 +20,5 @@ I use [Orca](https://github.com/stablyai/orca) for my whole development workflow
 [简体中文](./README.zh-CN.md) · [X](https://x.com/mirror960896) · [Bilibili](https://space.bilibili.com/321480847) · [EmaoStudio](https://emaostudio.online/)
 
 Email me at [Mirror7@emaostudio.online](mailto:Mirror7@emaostudio.online)
+
+<img src="gpt-dragon-girl.svg" alt="Animated pixel scene: the GPT dragon girl hops across the last 24 weeks of my GitHub contributions, one column per week and one block per day with contributions, collecting stars on the way.">

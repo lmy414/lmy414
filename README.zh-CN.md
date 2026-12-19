@@ -20,3 +20,5 @@
 [English](./README.md) · [X](https://x.com/mirror960896) · [B 站（镜花Mirror）](https://space.bilibili.com/321480847) · [EmaoStudio](https://emaostudio.online/)
 
 联系我 [Mirror7@emaostudio.online](mailto:Mirror7@emaostudio.online)
+
+<img src="gpt-dragon-girl.svg" alt="像素动画：GPT 龙娘在我最近 24 周的 GitHub 贡献格子上跳跃，每周一列，有公开贡献的一天一块，沿途收集星星。">
